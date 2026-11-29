@@ -15,7 +15,7 @@ This project brings a static portrait to life with flowing hair, animated eyes, 
 - **Breathing Effect** – Subtle motion gives the portrait a living appearance.
 - **Glow and Shimmer** – Delicate visual effects add depth to the ASCII artwork.
 - **Responsive Design** – Canvas adjusts to different screen sizes.
-                                             ![Living ASCII Portrait](assets/Screenshot.png)
+   ![Living ASCII Portrait](assets/screenshot.png)
 
 ## 🛠️ Tech Stack
 
